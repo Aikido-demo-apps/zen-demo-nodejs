@@ -24,3 +24,4 @@ primary_region = 'ams'
 
 [env]
 AIKIDO_FEATURE_SSE = 'true'
+AIKIDO_FEATURE_AI_NETWORK_CAPTURE = 'true'
