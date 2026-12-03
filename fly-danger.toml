@@ -12,4 +12,5 @@ primary_region = 'ams'
   cpus = 1
 
 [env]
+AIKIDO_CLIENT_IP_HEADER = 'Fly-Client-IP'
 AIKIDO_DISABLE = 'true'

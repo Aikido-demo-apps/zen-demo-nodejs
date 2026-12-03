@@ -23,5 +23,6 @@ primary_region = 'ams'
   cpus = 1
 
 [env]
+AIKIDO_CLIENT_IP_HEADER = 'Fly-Client-IP'
 AIKIDO_FEATURE_SSE = 'true'
 AIKIDO_FEATURE_AI_NETWORK_CAPTURE = 'true'
