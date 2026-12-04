@@ -110,6 +110,13 @@ app.get('/test_user_blocking', (c) => {
   return c.text("Hello User with id: " + c.req.header('user'))
 })
 
+app.get('/test_ip_headers', (c) => {
+  return c.json({
+    'x-forwarded-for': c.req.header('x-forwarded-for') ?? null,
+    'fly-client-ip': c.req.header('fly-client-ip') ?? null,
+  })
+})
+
 app.get('/api/custom-event', (c) => {
   const count = Number(c.req.query('count') ?? 1);
   if (!Number.isInteger(count) || count < 1 || count > 100) {
